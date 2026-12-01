@@ -1,0 +1,6 @@
+{
+  "appId": "com.englishup.offline",
+  "appName": "ENGLISH UP",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
