@@ -1,1 +1,34 @@
-
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10152b">
+<title>ENGLISH UP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-orb orb1"></div><div class="bg-orb orb2"></div>
+<main id="app" class="shell">
+  <section id="loginView" class="auth">
+    <div class="brand"><div class="logo">EU</div><div><div class="brand-name">ENGLISH <span>UP</span></div><div class="muted small">Learn • Practice • Grow</div></div></div>
+    <div class="lang-switch"><label for="appLanguage">Тіл / Язык / Language</label><select id="appLanguage"><option value="kk">Қазақша</option><option value="ru">Русский</option><option value="en">English</option></select></div>
+    <div class="hero"><div class="eyebrow">YOUR ENGLISH JOURNEY</div><h1>Ағылшын тілін<br><span>жаңа деңгейге</span> көтер!</h1><p>Сабақ оқы, тапсырма орында, сөздік қорыңды дамыт. Барлығы интернетсіз жұмыс істейді.</p></div>
+    <div class="panel login-panel">
+      <div class="tabs"><button class="tab active" id="studentTab">Кіру</button><button class="tab" id="adminTab">Админ</button></div>
+      <form id="loginForm">
+        <label for="login">Логин<input id="login" autocomplete="username" placeholder="Логин немесе email" required></label>
+        <label for="password">Құпиясөз<input id="password" type="password" autocomplete="current-password" placeholder="Құпиясөз" required></label>
+        <button class="primary wide" type="submit">Жүйеге кіру <span>→</span></button>
+        <div id="loginError" class="error"></div>
+      </form>
+      <div class="hint">Аккаунтты тек админ ашады. Жаңа аккаунт керек болса, админге хабарлас.</div>
+    </div>
+    <div class="footnote">OFFLINE MODE · ДЕРЕКТЕР ОСЫ ҚҰРЫЛҒЫДА САҚТАЛАДЫ</div>
+  </section>
+  <section id="adminView" class="hidden"></section>
+  <section id="studentView" class="hidden"></section>
+</main>
+<script src="lessons-data.js"></script>
+<script src="app.js"></script>
+</body></html>
